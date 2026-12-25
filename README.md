@@ -1,4 +1,4 @@
-# natural-slides
+# best-slide-skill
 
 > このリポジトリは[yoshitakagiii/natural-slides](https://github.com/yoshitakagiii/natural-slides)（MIT）のv1.1.0をフォークして次の内容を足したもの。元のスキルの決まりはそのまま残している。
 >
@@ -9,7 +9,7 @@
 > - 作成済みの資料を選んだ型と配色に書き換える手順
 > - 元のデザイン（色・フォント・言葉づかい）を残したまま、崩れと読みにくさだけを直す添削の手順
 >
-> 足した内容は`skills/natural-slides/SKILL.md`の末尾「見た目の型と構成のパーツ」に入っている。入れ方は下の「使い方」のとおり。
+> 足した内容は`skills/best-slide-skill/SKILL.md`の末尾「見た目の型と構成のパーツ」に入っている。入れ方は下の「使い方」のとおり。
 
 AIが作る日本語スライドにありがちな「細い線・余白だらけ・均等3カラム・箇条書きの羅列・ですます調の説明文」を避けるための、Claude向けスキル。図とイラスト、太い線、言い切る文で、人が手で作ったように見える資料を作る。営業資料、提案書、会社紹介、サービス説明、セミナー資料、テンプレートを想定している。
 
@@ -32,7 +32,7 @@ AIが作る日本語スライドにありがちな「細い線・余白だらけ
 - 型・色・図の案は案として出し、選ぶのは作る人
 - 構成や主張がまだ決まっていない時は、作り始める前に聞く。数字や実績を作って埋めない
 
-同じ決まりを`skills/natural-slides/SKILL.md`の頭にも書いてあり、Claudeはこの立ち位置で動く。
+同じ決まりを`skills/best-slide-skill/SKILL.md`の頭にも書いてあり、Claudeはこの立ち位置で動く。
 
 ## 使う所とできる事
 
@@ -100,58 +100,58 @@ Claudeのスライド型アーティファクトで作った場合、共有メ�
 
 ## 使い方
 
-Claude CodeやClaudeのスキル対応環境で、`skills/natural-slides/SKILL.md`を読み込める場所に置く。
+Claude CodeやClaudeのスキル対応環境で、`skills/best-slide-skill/SKILL.md`を読み込める場所に置く。
 
 ### Claudeのチャット（claude.ai・デスクトップアプリ）で使う
 
 いちばん手軽なのは、チャットでこのリポジトリのリンクを渡して頼む方法。設定の「機能」で「クラウドでコードを実行」と「外部ネットワークへの通信を許可」をオンにしてから、新しいチャットで次のように送る。
 
 ```text
-https://github.com/Naname0109/natural-slides のスキルを使えるようにして
+https://github.com/Naname0109/best-slide-skill のスキルを使えるようにして
 ```
 
-Claudeがリポジトリを取ってきて「Skillsを保存」のカードを出すので、「保存」を押せば入る。環境によっては、SKILL.mdとbrand.example.mdの2つが入った`.skill`ファイルのカードで渡される。その時はカードから保存する。新しい版にするときは「natural-slidesをGitHubの最新版にして」と頼む。いま入っている版は「natural-slidesのバージョンを教えて」と聞けばわかる。版ごとの変更は、このページの下の「更新履歴」にまとめている。
+Claudeがリポジトリを取ってきて「Skillsを保存」のカードを出すので、「保存」を押せば入る。環境によっては、SKILL.mdとbrand.example.mdの2つが入った`.skill`ファイルのカードで渡される。その時はカードから保存する。新しい版にするときは「best-slide-skillをGitHubの最新版にして」と頼む。いま入っている版は「best-slide-skillのバージョンを教えて」と聞けばわかる。版ごとの変更は、このページの下の「更新履歴」にまとめている。
 
-うまくいかないときはzipをアップロードする。リポジトリの一番上に[natural-slides.zip](natural-slides.zip)を置いてあるので、それを使う。自分で作るなら`skills/natural-slides`フォルダを丸ごとzipにする。zipの中身は`natural-slides/SKILL.md`と`natural-slides/brand.example.md`の形になっていればいい。
+うまくいかないときはzipをアップロードする。リポジトリの一番上に[best-slide-skill.zip](best-slide-skill.zip)を置いてあるので、それを使う。自分で作るなら`skills/best-slide-skill`フォルダを丸ごとzipにする。zipの中身は`best-slide-skill/SKILL.md`と`best-slide-skill/brand.example.md`の形になっていればいい。
 
 ```bash
-git clone https://github.com/Naname0109/natural-slides.git
-cd natural-slides/skills && zip -r ../../natural-slides.zip natural-slides
+git clone https://github.com/Naname0109/best-slide-skill.git
+cd best-slide-skill/skills && zip -r ../../best-slide-skill.zip best-slide-skill
 ```
 
-「設定」の「Skills」を開き、「Skillsを追加」→「Skillsをアップロード」でzipを選ぶ。新しいバージョンに入れ替えるときは、一覧でnatural-slidesを開き、右上の「…」から「置き換え」を選んでzipを選ぶ。入れ替えるたびにバージョンの番号（v1、v2…）が上がる。
+「設定」の「Skills」を開き、「Skillsを追加」→「Skillsをアップロード」でzipを選ぶ。新しいバージョンに入れ替えるときは、一覧でbest-slide-skillを開き、右上の「…」から「置き換え」を選んでzipを選ぶ。入れ替えるたびにバージョンの番号（v1、v2…）が上がる。
 
 ### Claude Codeで使う
 
-Claude Codeにも、チャットと同じ1行（「https://github.com/Naname0109/natural-slides のスキルを使えるようにして」）を送れば、Claudeがリポジトリを取ってきて`~/.claude/skills/`に入れる。自分で入れるなら、ユーザー全体のスキルとして使う場合は、このリポジトリをcloneして中の`skills/natural-slides`を`~/.claude/skills/`にコピーする。
+Claude Codeにも、チャットと同じ1行（「https://github.com/Naname0109/best-slide-skill のスキルを使えるようにして」）を送れば、Claudeがリポジトリを取ってきて`~/.claude/skills/`に入れる。自分で入れるなら、ユーザー全体のスキルとして使う場合は、このリポジトリをcloneして中の`skills/best-slide-skill`を`~/.claude/skills/`にコピーする。
 
 ```bash
-git clone https://github.com/Naname0109/natural-slides.git
-cp -r natural-slides/skills/natural-slides ~/.claude/skills/
+git clone https://github.com/Naname0109/best-slide-skill.git
+cp -r best-slide-skill/skills/best-slide-skill ~/.claude/skills/
 ```
 
 プロジェクト単位で使うなら、同じものをそのリポジトリの`.claude/skills/`以下に置く。
 
-置いたあとは「このサービスの営業資料を作って」「提案書のテンプレートを作って」のように頼めば、スキルの説明文にある条件に合ったときにClaudeが自動で読み込む。明示的に呼びたいときは`/natural-slides`のように指定する環境もある。
+置いたあとは「このサービスの営業資料を作って」「提案書のテンプレートを作って」のように頼めば、スキルの説明文にある条件に合ったときにClaudeが自動で読み込む。明示的に呼びたいときは`/best-slide-skill`のように指定する環境もある。
 
 ### Codexなどのエージェントで使う
 
-スキルのフォルダを読めるエージェントでは、`skills/natural-slides`のフォルダをそのエージェントのスキルの場所に置く。Codexはプロジェクトの`.agents/skills/`の下（[Codexの説明](https://developers.openai.com/codex/skills)）。
+スキルのフォルダを読めるエージェントでは、`skills/best-slide-skill`のフォルダをそのエージェントのスキルの場所に置く。Codexはプロジェクトの`.agents/skills/`の下（[Codexの説明](https://developers.openai.com/codex/skills)）。
 
 ```bash
-git clone https://github.com/Naname0109/natural-slides.git
-mkdir -p .agents/skills && cp -r natural-slides/skills/natural-slides .agents/skills/
+git clone https://github.com/Naname0109/best-slide-skill.git
+mkdir -p .agents/skills && cp -r best-slide-skill/skills/best-slide-skill .agents/skills/
 ```
 
-呼ぶ時は`$natural-slides`と書くか、「natural-slidesのスキルでこの資料を添削して」のように頼む。
+呼ぶ時は`$best-slide-skill`と書くか、「best-slide-skillのスキルでこの資料を添削して」のように頼む。
 
 ### コマンドで入れる（npx skills）
 
 [skills](https://github.com/vercel-labs/skills)のコマンドを使うと、対応しているエージェントへまとめて入れられる。
 
 ```bash
-npx skills add Naname0109/natural-slides
-npx skills add Naname0109/natural-slides -g -a claude-code
+npx skills add Naname0109/best-slide-skill
+npx skills add Naname0109/best-slide-skill -g -a claude-code
 ```
 
 1行目は今のプロジェクトに、2行目はClaude Codeのユーザー全体に入れる。このリポジトリではまだ試していない（下の「確認した範囲」）。
@@ -165,7 +165,7 @@ npx skills add Naname0109/natural-slides -g -a claude-code
 | 事 | 状態 |
 |---|---|
 | Claude Codeで読み込み、3つの頼み方で資料を作る | 確認した（2026年12月25日）。添削と型に移すは、スキルだけを渡した別のエージェント2つに3枚の資料で行わせ、画像で結果を見た |
-| リポジトリに置いた`natural-slides.zip`の中身 | 確認した（`natural-slides/SKILL.md`と`natural-slides/brand.example.md`） |
+| リポジトリに置いた`best-slide-skill.zip`の中身 | 確認した（`best-slide-skill/SKILL.md`と`best-slide-skill/brand.example.md`） |
 | Claudeのチャットで1行送って「Skillsを保存」のカードから入れる | パソコンのブラウザの手順として書いた。スマホのアプリでは未確認 |
 | Codexでの読み込み | 未確認 |
 | `npx skills add` | 未確認 |
@@ -179,11 +179,11 @@ npx skills add Naname0109/natural-slides -g -a claude-code
 
 決まった設定は、Claude Codeならスキルのフォルダに`brand.md`として保存され、次からは尋ねずにその設定で作る。Claudeのチャットのようにスキルのフォルダに書き込めない環境では、Claudeが設定の中身を渡すので、プロジェクトの指示に貼っておく。
 
-質問を飛ばしたいなら、先に`skills/natural-slides/brand.example.md`を`brand.md`という名前でコピーし、値を書き換えておけばいい。
+質問を飛ばしたいなら、先に`skills/best-slide-skill/brand.example.md`を`brand.md`という名前でコピーし、値を書き換えておけばいい。
 
 ## イラストとCanva
 
-Canvaのアカウントを持ち、CanvaのコネクタをClaudeにつないでいれば、表紙や章扉、図のないページに、斜め上から見たフラットなビジネスイラストが入る。Claudeがイラストを生成し、原寸のPNGで受け取って資料に入れるところまで自動で進める。作業用に「natural-slides画像書き出し用」というデザインがCanvaに1つ作られるが、資料ができたら消してかまわない。
+Canvaのアカウントを持ち、CanvaのコネクタをClaudeにつないでいれば、表紙や章扉、図のないページに、斜め上から見たフラットなビジネスイラストが入る。Claudeがイラストを生成し、原寸のPNGで受け取って資料に入れるところまで自動で進める。作業用に「best-slide-skill画像書き出し用」というデザインがCanvaに1つ作られるが、資料ができたら消してかまわない。
 
 Canvaがなくても、資料は欠けずにできあがる。その場合、Claudeははじめからイラストを使わない組み方で作る。主役は図解と大きな数字で、表紙はメインカラーの面と大きなタイトル、章扉は大きな章番号、図のないページは大きなアイコンか大きく置いた一文で組む。空の枠や「ここに絵を入れる」という置き場は残らない。自分で用意した絵を渡せばそれを使って作る。
 
@@ -191,7 +191,7 @@ ClaudeのチャットでCanvaを使う場合は、Claudeが画像を取り込む
 
 ## 文章の自然さを上げたいとき
 
-スライドに載せる文の自然さをさらに詰めたいときは、日本語の文章スキルと併用するとよい。[AnIT012/nihongo](https://github.com/AnIT012/nihongo)（MIT）や[coji/natural-japanese](https://github.com/coji/natural-japanese)（MIT）が入っていれば、Claudeはそれも使って文を書く。どちらも入っていなくてもnatural-slidesは動くので、必須ではない。
+スライドに載せる文の自然さをさらに詰めたいときは、日本語の文章スキルと併用するとよい。[AnIT012/nihongo](https://github.com/AnIT012/nihongo)（MIT）や[coji/natural-japanese](https://github.com/coji/natural-japanese)（MIT）が入っていれば、Claudeはそれも使って文を書く。どちらも入っていなくてもbest-slide-skillは動くので、必須ではない。
 
 ## 更新履歴
 
@@ -205,7 +205,7 @@ ClaudeのチャットでCanvaを使う場合は、Claudeが画像を取り込む
 
 ### v1.1.0+n3（2026年12月25日・このフォークで足した分）
 
-READMEに、このスキルの考え方、実際の例3つ、ClaudeのほかのAIエージェントで使う方法、確認した範囲を足した。SKILL.mdの頭に「このスキルの立ち位置」を足した。`paste-in.md`と`natural-slides.zip`を置いた。
+READMEに、このスキルの考え方、実際の例3つ、ClaudeのほかのAIエージェントで使う方法、確認した範囲を足した。SKILL.mdの頭に「このスキルの立ち位置」を足した。`paste-in.md`と`best-slide-skill.zip`を置いた。
 
 ### v1.1.0+n2（2026年12月25日・このフォークで足した分）
 

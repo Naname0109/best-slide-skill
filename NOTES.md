@@ -14,7 +14,7 @@
 
 ## 併用スキル
 
-文章の自然さを詰めるための[coji/natural-japanese](https://github.com/coji/natural-japanese)は別のスキルで、このリポジトリには含まれない。使いたい場合は各自で導入する。natural-slidesは単体で動く。
+文章の自然さを詰めるための[coji/natural-japanese](https://github.com/coji/natural-japanese)は別のスキルで、このリポジトリには含まれない。使いたい場合は各自で導入する。best-slide-skillは単体で動く。
 
 ## 出力環境
 
