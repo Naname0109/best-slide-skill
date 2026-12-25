@@ -1,5 +1,14 @@
 # natural-slides
 
+> このリポジトリは[yoshitakagiii/natural-slides](https://github.com/yoshitakagiii/natural-slides)（MIT）のv1.1.0をフォークして次の内容を足したもの。元のスキルの決まりはそのまま残している。
+>
+> - 見た目の型を3つから選ぶ（A 縦バー型・B 帯ヘッダー型・C 細帯型）。資料1本に型は1つ
+> - 色の組み合わせ6組（メイン・明るい同系色・アクセント）
+> - 作り始めに2種類のイメージを見せて選んでもらう
+> - 構成の部品（目次のマップ、章の入り方、悪い例と良い例など）と、直す時の手順、見せる前の検証
+>
+> 足した内容は`skills/natural-slides/SKILL.md`の末尾「見た目の型と構成の部品」に入っている。入れ方は下の「使い方」のとおり。
+
 AIが作る日本語スライドにありがちな「細い線・余白だらけ・均等3カラム・箇条書きの羅列・ですます調の説明文」を避けるための、Claude向けスキル。図とイラスト、太い線、言い切る文で、人が手で作ったように見える資料を作る。営業資料、提案書、会社紹介、サービス説明、セミナー資料、テンプレートを想定している。
 
 特定の会社や業種に縛られないよう作ってある。メインカラー1色・ロゴ・社名を「ブランド設定」で差し替えれば、そのまま自分の資料に使える。色や線の太さ、図解の型（工程フロー、ピラミッド、マトリクス、ロジックツリー、スイムレーン図、ファネル図、ガントチャート、散布図、ヒートマップなど30種類ほど。見せたいことから型を選ぶ表付き）、余白の取り方まで具体的な数値で指示しているのが中身の大半。
@@ -31,7 +40,7 @@ Claude CodeやClaudeのスキル対応環境で、`skills/natural-slides/SKILL.m
 いちばん手軽なのは、チャットでこのリポジトリのリンクを渡して頼む方法。設定の「機能」で「クラウドでコードを実行」と「外部ネットワークへの通信を許可」をオンにしてから、新しいチャットで次のように送る。
 
 ```text
-https://github.com/yoshitakagiii/natural-slides のスキルを使えるようにして
+https://github.com/Naname0109/natural-slides のスキルを使えるようにして
 ```
 
 Claudeがリポジトリを取ってきて「Skillsを保存」のカードを出すので、「保存」を押せば入る。このやり方で保存されるのはSKILL.md 1ファイルで、brand.example.mdの中身はSKILL.mdの中に入る。新しい版にするときは「natural-slidesをGitHubの最新版にして」と頼む。いま入っている版は「natural-slidesのバージョンを教えて」と聞けばわかる。版ごとの変更は、このページの下の「更新履歴」にまとめている。
@@ -39,7 +48,7 @@ Claudeがリポジトリを取ってきて「Skillsを保存」のカードを�
 うまくいかないときは、zipをアップロードする。`skills/natural-slides`フォルダを丸ごとzipにする。zipの中身は`natural-slides/SKILL.md`と`natural-slides/brand.example.md`の形になっていればいい。
 
 ```bash
-git clone https://github.com/yoshitakagiii/natural-slides.git
+git clone https://github.com/Naname0109/natural-slides.git
 cd natural-slides/skills && zip -r ../../natural-slides.zip natural-slides
 ```
 
@@ -47,10 +56,10 @@ cd natural-slides/skills && zip -r ../../natural-slides.zip natural-slides
 
 ### Claude Codeで使う
 
-Claude Codeにも、チャットと同じ1行（「https://github.com/yoshitakagiii/natural-slides のスキルを使えるようにして」）を送れば、Claudeがリポジトリを取ってきて`~/.claude/skills/`に入れる。自分で入れるなら、ユーザー全体のスキルとして使う場合は、このリポジトリをcloneして中の`skills/natural-slides`を`~/.claude/skills/`にコピーする。
+Claude Codeにも、チャットと同じ1行（「https://github.com/Naname0109/natural-slides のスキルを使えるようにして」）を送れば、Claudeがリポジトリを取ってきて`~/.claude/skills/`に入れる。自分で入れるなら、ユーザー全体のスキルとして使う場合は、このリポジトリをcloneして中の`skills/natural-slides`を`~/.claude/skills/`にコピーする。
 
 ```bash
-git clone https://github.com/yoshitakagiii/natural-slides.git
+git clone https://github.com/Naname0109/natural-slides.git
 cp -r natural-slides/skills/natural-slides ~/.claude/skills/
 ```
 
